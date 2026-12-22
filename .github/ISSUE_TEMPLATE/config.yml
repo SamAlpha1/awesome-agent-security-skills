@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem with a listed resource
+    url: https://github.com/SamAlpha1/awesome-agent-security-skills/blob/main/SECURITY.md
+    about: Read the security policy before reporting a compromised or malicious listing.

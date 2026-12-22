@@ -1,0 +1,54 @@
+name: Suggest a resource
+description: Suggest a tool or resource for the Awesome Agent Security Skills list
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+      placeholder: e.g. SkillTrust
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Canonical project or publication URL. Must be reachable.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Scanners and auditors
+        - MCP security
+        - Prompt-injection defense and guardrails
+        - Red-teaming and evaluation
+        - Sandboxing and permissions
+        - Skill and plugin registries
+        - Learning resources
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One honest line
+      description: What it does and who it is for. No marketing claims, no star counts.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Why it belongs here
+      description: How it meets the inclusion criteria (real, security-relevant, maintained or canonical). Note known limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: affiliation
+    attributes:
+      label: Affiliation
+      options:
+        - label: This is my own project or I am affiliated with it
