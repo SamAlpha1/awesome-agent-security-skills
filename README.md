@@ -57,6 +57,7 @@ Before you install any agent skill or MCP server:
 
 ## Prompt-injection defense and guardrails
 
+- [Beacon Firewall](https://beaconfirewall.com) — Offline prompt-injection firewall for AI agents; checks tool outputs, emails, documents, and MCP tool descriptions before the agent acts. Closed-source engine, free for individuals.
 - [LLM Guard](https://github.com/protectai/llm-guard) — Protect AI's toolkit of input/output scanners for prompt injection, secrets, and toxic content.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Framework for adding structural, type, and quality guardrails around LLM inputs and outputs.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails for agents: express security policies over agent traces and enforce them at runtime.
