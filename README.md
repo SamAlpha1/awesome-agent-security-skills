@@ -52,17 +52,17 @@ Before you install any agent skill or MCP server:
 - [Model Context Protocol servers](https://github.com/modelcontextprotocol/servers) — The official reference MCP server implementations; read these to learn what a well-scoped server looks like.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) — Official visual testing tool for MCP servers: inspect tools, resources, and prompts before connecting an agent.
 - [MCP Registry](https://github.com/modelcontextprotocol/registry) — The official registry project for discovering MCP servers.
-- [Trail of Bits MCP Context Protector](https://github.com/trailofbits/mcp-context-protector) — Guards the agent's context against malicious MCP server responses and tool-poisoning attempts.
+- [Trail of Bits MCP Context Protector](https://github.com/trailofbits/mcp-context-protector) **[archived]** — Guards the agent's context against malicious MCP server responses and tool-poisoning attempts.
 - [ActionCage](https://github.com/SamAlpha1/ActionCage) — My deterministic policy firewall for agent tool calls: allow, review, or deny, fail-closed and auditable, with standalone policy validation for CI.
 
 ## Prompt-injection defense and guardrails
 
 - [Beacon Firewall](https://beaconfirewall.com) — Offline prompt-injection firewall for AI agents; checks tool outputs, emails, documents, and MCP tool descriptions before the agent acts. Closed-source engine, free for individuals.
-- [LLM Guard](https://github.com/protectai/llm-guard) — Protect AI's toolkit of input/output scanners for prompt injection, secrets, and toxic content.
+- [LLM Guard](https://github.com/protectai/llm-guard) **[archived]** — Protect AI's toolkit of input/output scanners for prompt injection, secrets, and toxic content.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Framework for adding structural, type, and quality guardrails around LLM inputs and outputs.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails for agents: express security policies over agent traces and enforce them at runtime.
 - [PurpleLlama](https://github.com/meta-llama/PurpleLlama) — Meta's open safety toolkit, including Llama Guard, Prompt Guard, and Code Shield.
-- [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt-injection detector combining heuristics, an LLM judge, and a vector store of attacks.
+- [Rebuff](https://github.com/protectai/rebuff) **[archived]** — Self-hardening prompt-injection detector combining heuristics, an LLM judge, and a vector store of attacks.
 - [Vigil](https://github.com/deadbits/vigil-llm) — Prompt-injection detection using embeddings, heuristics, and transformer models.
 - [SideEffectMap](https://github.com/SamAlpha1/SideEffectMap) — My deterministic before/after filesystem snapshots that reveal what an agent command actually changed.
 
@@ -75,7 +75,7 @@ Before you install any agent skill or MCP server:
 ## Sandboxing and permissions
 
 - [E2B](https://github.com/e2b-dev/E2B) — Open-source infrastructure for running agent code in secure, isolated cloud sandboxes.
-- [Daytona](https://github.com/daytonaio/daytona) — Secure, elastic infrastructure for running agent-generated code.
+- [Daytona](https://github.com/daytonaio/daytona) **[archived]** — Secure, elastic infrastructure for running agent-generated code.
 - [microsandbox](https://github.com/superradcompany/microsandbox) — Local-first microVM runtime for isolating agent workloads on your own machine.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) — AWS's lightweight microVM technology for strong, fast isolation boundaries.
 - [Bubblewrap](https://github.com/containers/bubblewrap) — Unprivileged Linux sandboxing used to confine processes with namespaces and bind mounts.
