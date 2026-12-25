@@ -70,7 +70,7 @@ Before you install any agent skill or MCP server:
 
 - [garak](https://github.com/NVIDIA/garak) — NVIDIA's LLM vulnerability scanner: probes models and agents for prompt injection, leakage, and unsafe output.
 - [promptfoo](https://github.com/promptfoo/promptfoo) — Evaluation and red-teaming framework for LLM apps and agents, with CI-friendly assertions.
-- [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for generative AI red-teaming.
+- [PyRIT](https://github.com/microsoft/PyRIT) — Microsoft's Python Risk Identification Tool for generative AI red-teaming.
 
 ## Sandboxing and permissions
 
