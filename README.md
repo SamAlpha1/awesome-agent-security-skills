@@ -44,6 +44,8 @@ Before you install any agent skill or MCP server:
 - [Tencent AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) — Full-stack AI red-teaming platform covering agent scan, skills scan, and MCP scanning.
 - [Agentic Radar](https://github.com/splx-ai/agentic-radar) — Security scanner for LLM agentic workflows, mapping tools and data flows in agent code.
 - [AgentShield](https://github.com/affaan-m/agentshield) — Auditor for agent configurations: hardcoded secrets, permission misconfigs, hook injection, and MCP server risks, as a CLI and GitHub Action.
+- [mcp-skill-gate](https://github.com/xiaoyuCR7/mcp-skill-gate) — Linter and CI gate for Agent Skills (`SKILL.md`) and MCP servers: spec checks plus security scanning for tool poisoning and leaked secrets, with trigger-collision detection.
+- [Skilland Skill Kit](https://github.com/skillandhq/skill-kit) — CLI, security scanner, packager, and GitHub Action for Agent Skills: validates `SKILL.md` specs and scans for prompt injection and hidden exfiltration, with SARIF output.
 - [ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint) — My static linter and integrity manifests for agent instructions, skills, and MCP configuration.
 - [ModelScan](https://github.com/protectai/modelscan) — Protect AI's scanner for model serialization attacks in serialized model files.
 
