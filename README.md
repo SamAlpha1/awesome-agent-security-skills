@@ -64,6 +64,7 @@ Before you install any agent skill or MCP server:
 - [LLM Guard](https://github.com/protectai/llm-guard) **[archived]** — Protect AI's toolkit of input/output scanners for prompt injection, secrets, and toxic content.
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) — Framework for adding structural, type, and quality guardrails around LLM inputs and outputs.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails for agents: express security policies over agent traces and enforce them at runtime.
+- [bloodwall](https://github.com/yanstd888/bloodwall) — Local agent security firewall for coding-agent hooks: secret redaction, a credential guard, and MCP scanning with hash-pins, with no telemetry.
 - [PurpleLlama](https://github.com/meta-llama/PurpleLlama) — Meta's open safety toolkit, including Llama Guard, Prompt Guard, and Code Shield.
 - [Rebuff](https://github.com/protectai/rebuff) **[archived]** — Self-hardening prompt-injection detector combining heuristics, an LLM judge, and a vector store of attacks.
 - [Vigil](https://github.com/deadbits/vigil-llm) — Prompt-injection detection using embeddings, heuristics, and transformer models.
