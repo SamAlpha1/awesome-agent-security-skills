@@ -49,6 +49,7 @@ Before you install any agent skill or MCP server:
 - [ManifestSift](https://github.com/Ajayprakashk7/manifestsift) — Offline, zero-dependency scanner for MCP configs and Agent Skills: deterministic findings with remediation guidance, JSON/SARIF output, and a GitHub Action gate.
 - [ProvenanceLint](https://github.com/SamAlpha1/ProvenanceLint) — My static linter and integrity manifests for agent instructions, skills, and MCP configuration.
 - [ModelScan](https://github.com/protectai/modelscan) — Protect AI's scanner for model serialization attacks in serialized model files.
+- [rulescope](https://github.com/thesamuraisteve/rulescope) — Auditor for agent context files (`AGENTS.md`, `SKILL.md`, `.mcp.json`): catches prompt-injection, hidden Unicode, hardcoded secrets and unpinned MCP servers, with SARIF output and zero runtime dependencies.
 
 ## MCP security
 
